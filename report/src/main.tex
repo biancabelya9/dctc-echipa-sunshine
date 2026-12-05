@@ -1,0 +1,109 @@
+% Raportul de proiect DCTC: scheletul echipei (Overleaf, compilator pdfLaTeX).
+% Ce completați: textele din parantezele drepte roșii, \decompletat{...}; la final nu mai rămâne niciunul.
+% Nu redenumiți main.tex, refs.bib și folderul figures/; numele fișierelor: litere mici, fără spații și diacritice.
+
+\documentclass[11pt,a4paper]{article}
+
+% Pachetele (explicate în cursul 4, capitolul 5)
+\usepackage[T1]{fontenc}         % diacriticele ă, â, î, ș, ț și despărțirea în silabe
+\usepackage[romanian]{babel}     % „Figura”, „Tabela”, „Bibliografie”, regulile limbii române
+\usepackage{lmodern}             % fontul Latin Modern, clar și pe ecran
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}             % formule: equation, align
+\usepackage{graphicx}            % figuri: \includegraphics
+\usepackage{booktabs}            % tabele: \toprule, \midrule, \bottomrule
+\usepackage{xcolor}
+\usepackage[numbers]{natbib}   % citări numerotate [1]; adresele web și DOI-urile în bibliografie
+\usepackage[hidelinks]{hyperref} % link-uri; se încarcă ultimul
+
+% Marcajul câmpurilor de completat (îl ștergeți pe măsură ce completați)
+\newcommand{\decompletat}[1]{\textcolor{red}{[#1]}}
+
+\title{Clima locala. Cum au evoluat temperaturile medii și precipitațiile în regiunea Baia Mare în ultimii 10 ani?}
+\author{Larisa Darolti \and Bianca Belya \and Alexia Dirle\\[4pt]
+  \small Echipa sunshine, \emph{Dezvoltare colaborativă și tehnologii cloud}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Tema aleasă de echipa noastră este analiza evoluției climei locale în Baia Mare pe parcursul ultimilor 10 ani. Întrebarea studiului este: „Cum s-au modificat temperaturile medii anuale și regimul precipitațiilor în Baia Mare/ Maramures în perioada 2015–2025 și ce tendințe sezoniere se observă?”. Am ales această temă deoarece schimbările climatice influențează direct calitatea vieții și activitățile locale, iar analiza datelor istorice ne permite să identificăm tipare concrete. Setul de date este preluat din platforma: Meteostat și conține măsurători zilnice de temperatură și precipitații.
+\end{abstract}
+
+\section{Introducere}
+\label{sec:introducere}
+Analiza evoluției climatice la nivel local este importantă pentru înțelegerea modului în care schimbările climatice globale și regionale se reflectă asupra unei anumite zone geografice. Lucrarea de față urmărește evoluția parametrilor climatici în municipiul Baia Mare, având în vedere particularitățile geografice și climatice ale acestei zone. Importanța studiului este justificată de influența pe care variațiile temperaturii și precipitațiilor o pot avea asupra activităților economice, mediului înconjurător și vieții cotidiene a comunității locale. De asemenea, cercetările recente realizate pe baza observațiilor meteorologice din România confirmă existența unor tendințe de încălzire și evidențiază diferențe sezoniere în evoluția precipitațiilor \cite{dumitrescu2025}.
+
+Întrebarea principală de cercetare a acestui studiu este: „Cum s-au modificat temperaturile medii anuale și regimul precipitațiilor în Baia Mare în perioada 2015–2025 și ce tendințe sezoniere se observă?”
+
+Pentru a răspunde acestei întrebări, studiul utilizează un set de date meteorologice cu măsurători zilnice privind temperatura aerului și cantitatea de precipitații pentru perioada 2015–2025, preluate din platformele Open-Meteo, Meteostat și Kaggle, inițiative independente ce agregă observații de la servicii meteorologice oficiale \cite{meteostat_baiamare}. Aceste date sunt disponibile public sub licențe deschise, precum Creative Commons Attribution 4.0 International (CC BY 4.0), permițând utilizarea și analiza lor cu menționarea sursei \cite{meteostat_baiamare}. Datele sunt analizate pentru identificarea variațiilor anuale și sezoniere, urmărindu-se evidențierea eventualelor tendințe și diferențe între anotimpuri.
+
+În continuare, raportul descrie metodologia de prelucrare a datelor, analizează evoluția anuală și sezonieră a temperaturilor și precipitațiilor și prezintă concluziile principale.
+
+
+\section{Date și metodă}
+\label{sec:date}
+
+Datele provin din platforma Meteostat, ~\cite{meteostat_baiamare}.
+Setul de date conține măsurători meteorologice zilnice din perioada 2015--2025, exprimate în grade Celsius ($^\circ C$) pentru temperatură și milimetri (mm) pentru precipitații. Au fost utilizate coloanele corespunzătoare datei, temperaturii medii și cantității de precipitații. Datele au fost descărcate în format CSV și curățate prin eliminarea valorilor lipsă și a înregistrărilor duplicate.
+
+Indicatorul principal este variația procentuală anuală a temperaturii medii, calculată cu relația
+\begin{equation}
+  r_t = \frac{x_t - x_{t-1}}{x_{t-1}} \cdot 100,
+  \label{eq:indicator}
+\end{equation}
+unde $x_t$ este temperatura medie anuală din anul curent, iar $r_t$ este variația procentuală a temperaturii medii față de anul precedent.
+
+\section{Rezultate}
+\label{sec:rezultate}
+
+Tabela~\ref{tab:rezumat} rezumă temperaturile medii și cantitățile medii de precipitații pentru fiecare anotimp, iar Figura~\ref{fig:principala} arată evoluția temperaturilor medii anuale și a precipitațiilor în Baia Mare în perioada 2015--2025.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Temperatura medie și precipitațiile medii sezoniere (valori ilustrative).}
+  \label{tab:rezumat}
+  \begin{tabular}{lrr}
+    \toprule
+    Anotimp & Temperatura medie ($^\circ$C) & Precipitații medii (mm) \\
+    \midrule
+    Primăvara & 12,4 & 3,1 \\
+    Vara & 10,8 & 2,7 \\
+    Toamna & 9,5  & 2,2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/figura-exemplu.png}
+\caption{Evoluția temperaturilor medii și a precipitațiilor în Baia Mare, în perioada 2015--2025. Sursa: Open-Meteo, Meteostat și Kaggle.}  \label{fig:principala}
+\end{figure}
+
+\decompletat{Interpretarea rezultatelor: ce se vede în tabelă și în figură, cu valori concrete.}
+
+\section{Concluzii}
+\label{sec:concluzii}
+
+{Răspunsul la întrebarea studiului, limitele analizei, ce s-ar putea face mai departe.}
+
+% Bibliografia: intrările din refs.bib (exportate din Zotero, cursul 5), citate în text cu \cite{...}.
+% Stilul unsrtnat le numerotează în ordinea primei citări și afișează URL-urile și DOI-urile.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\section*{Declarație privind utilizarea instrumentelor AI}
+
+Am folosit instrumente AI pentru formatare, pentru gasirea mai rapida de surse si pentru corectarea greselilor.
+
+\section*{Contribuția fiecărui membru}
+
+\begin{itemize}
+  \item Belya Bianca: Introducere.
+  \item Larisa Darolti: Date și metodă.
+  \item Alexia Dirle}: Rezultate.
+\end{itemize}
+
+\end{document}
