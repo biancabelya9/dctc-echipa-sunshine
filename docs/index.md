@@ -22,9 +22,9 @@ Graficul prezintă evoluția temperaturilor medii și a extremelor termice înre
 
 ## Materiale
 
-- [Raportul (PDF)](https://github.com/belyabianca9/dctc-echipa-sunshine/blob/main/report/raport.pdf)
-- [Notebook-ul reproductibil](https://colab.research.google.com/github/belyabianca9/dctc-echipa-sunshine/blob/main/notebooks/analiza.ipynb)
-- [Depozitul GitHub](https://github.com/belyabianca9/dctc-echipa-sunshine)
+- [Raportul (PDF)]https://github.com/biancabelya9/dctc-echipa-sunshine/blob/main/report/raport.pdf
+- [Notebook-ul reproductibil] https://colab.research.google.com/github/biancabelya9/dctc-echipa-sunshine/blob/main/notebooks/laridarolti-explorare.ipynb
+- [Depozitul GitHub] https://github.com/biancabelya9/dctc-echipa-sunshine
 
 ## Contribuții
 
