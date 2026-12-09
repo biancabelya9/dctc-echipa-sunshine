@@ -28,4 +28,8 @@ Graficul prezintă evoluția temperaturilor medii și a extremelor termice înre
 
 ## Contribuții
 
-Belya Bianca: am contribuit în partea de responsabil de raport.
+## Belya Bianca
+Am contribuit în partea de responsabil de raport, m-am ocupat de pregătirea conținutului paginii.
+## Darolti Larisa
+
+## Dîrle Alexia
