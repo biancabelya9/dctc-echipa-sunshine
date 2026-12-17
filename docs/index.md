@@ -1,32 +1,35 @@
 ---
 layout: default
-title: "<titlul temei>"
+title: Echipa Sunshine
 ---
 
-# `<titlul temei>`
+# Clima locală
 
-**Echipa `<numele echipei>`**: `<Nume Prenume>`, `<Nume Prenume>`, `<Nume Prenume>`, `<Nume Prenume>` · Matematică informatică și Informatică, anul I · UTCN CUNBM
+**Echipa Sunshine**: Belya Bianca, Darolti Larisa, Dîrle Alexia· Matematică informatică și Informatică, anul I · UTCN CUNBM
 
 ## Întrebarea studiului
 
-`<O propoziție. Ce ați vrut să aflați și de ce contează?>`
+Cum au evoluat temperaturile medii, maxime și minime, precum și regimul precipitațiilor în municipiul Baia Mare pe parcursul ultimilor 6 ani?
 
 ## Datele
 
-`<Două propoziții: sursa, perioada, ce măsoară. Link către sursă.>`
-
+Datele climatice zilnice provin de la stația meteorologică Baia Mare prin platforma [Meteostat](https://meteostat.net) și acoperă o perioadă de 6 ani. Setul de date măsoară temperaturiile medii, minime și maxime zilnice(°C), precum și cantitatea de precipitații (mm).
 ## Rezultatul principal
 
 ![Figura principală](figura-1.png)
 
-`<Trei propoziții: ce arată figura, ce ați concluzionat, ce nu puteți concluziona din aceste date. Figura se copiază din report/figures/ în docs/, pentru că site-ul vede doar folderul docs/.>`
+Graficul prezintă evoluția temperaturilor medii și a extremelor termice înregistrate în Baia Mare pe parcursul perioadei analizate. Se observă o variație sezonieră clară, cu veri din ce în ce mai calde și maxime termice care depășesc frecvent mediile multianuale ale zonei. Totodată, analiza evidențiază o ușoară tendință de încălzire pe termen mediu, corelată cu perioade mai lungi fără precipitații semnificative.
 
 ## Materiale
 
-- [Raportul (PDF)](https://github.com/<utilizator>/<depozit>/blob/main/report/raport.pdf)
-- [Notebook-ul reproductibil](https://colab.research.google.com/github/<utilizator>/<depozit>/blob/main/notebooks/analiza.ipynb)
-- [Depozitul GitHub](https://github.com/<utilizator>/<depozit>)
+- [Raportul (PDF)]https://github.com/biancabelya9/dctc-echipa-sunshine/blob/main/report/raport.pdf
+- [Notebook-ul reproductibil] https://colab.research.google.com/github/biancabelya9/dctc-echipa-sunshine/blob/main/notebooks/laridarolti-explorare.ipynb
+- [Depozitul GitHub] https://github.com/biancabelya9/dctc-echipa-sunshine
 
 ## Contribuții
 
-`<Un paragraf de la fiecare membru, adăugat prin pull request propriu.>`
+## Belya Bianca
+Am contribuit în partea de responsabil de raport, m-am ocupat de pregătirea conținutului paginii.
+## Darolti Larisa
+
+## Dîrle Alexia
