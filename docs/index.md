@@ -16,7 +16,7 @@ Cum au evoluat temperaturile medii, maxime și minime, precum și regimul precip
 Datele climatice zilnice provin de la stația meteorologică Baia Mare prin platforma [Meteostat](https://meteostat.net) și acoperă o perioadă de 6 ani. Setul de date măsoară temperaturiile medii, minime și maxime zilnice(°C), precum și cantitatea de precipitații (mm).
 ## Rezultatul principal
 
-![Figura principală](figura-1.png)
+![Figura principală](temp_2017_2025.png)
 
 Graficul prezintă evoluția temperaturilor medii și a extremelor termice înregistrate în Baia Mare pe parcursul perioadei analizate. Se observă o variație sezonieră clară, cu veri din ce în ce mai calde și maxime termice care depășesc frecvent mediile multianuale ale zonei. Totodată, analiza evidențiază o ușoară tendință de încălzire pe termen mediu, corelată cu perioade mai lungi fără precipitații semnificative.
 
@@ -30,6 +30,9 @@ Graficul prezintă evoluția temperaturilor medii și a extremelor termice înre
 
 ## Belya Bianca
 Am contribuit în partea de responsabil de raport, m-am ocupat de pregătirea conținutului paginii.
+
 ## Darolti Larisa
+Am contribuit la partea de analiza a datelor si la raportul overleaf.
 
 ## Dîrle Alexia
+Am contribuit la generarea si salvarea figurilor in report/figures si la verificarea rezultatelor prezentate in raport.
